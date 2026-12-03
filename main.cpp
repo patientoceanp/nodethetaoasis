@@ -29,18 +29,34 @@ void square_value() {
     (void)square;
 }
 
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int clever_maple();
-extern "C" void clever_compass();
-extern "C" void sable_harbor();
-extern "C" void vivid_prism();
+extern "C" void serene_canyon();
+extern "C" void brisk_haven();
 
 int main() {
     average_values();
     char_frequency();
     is_even();
     square_value();
-    clever_compass();
-    sable_harbor();
-    vivid_prism();
+    collect_triples();
+    count_multiples();
+    serene_canyon();
+    brisk_haven();
     return clever_maple();
 }
